@@ -1,0 +1,18 @@
+{
+  "functions": {
+    "api/entrada_garantida.py": {
+      "maxDuration": 60,
+      "includeFiles": "etl/**",
+      "excludeFiles": "{public/**,dados/**}"
+    }
+  },
+  "rewrites": [
+    { "source": "/api/entrada-garantida", "destination": "/api/entrada_garantida" }
+  ],
+  "crons": [
+    {
+      "path": "/api/entrada_garantida",
+      "schedule": "0 6 * * *"
+    }
+  ]
+}

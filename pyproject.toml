@@ -1,0 +1,17 @@
+[project]
+name = "dph-inteligencia-habitacional"
+version = "1.1.0"
+requires-python = ">=3.11"
+dependencies = [
+  "pandas==2.2.3",
+]
+
+[project.optional-dependencies]
+# Somente para rodar o ETL localmente a partir de um .xlsx (não é necessário na Vercel).
+local = ["openpyxl>=3.1"]
+
+[tool.uv]
+package = false
+
+[tool.vercel]
+entrypoint = "api.entrada_garantida:handler"

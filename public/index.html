@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inteligência Habitacional — DPH</title>
+  <meta name="description" content="Plataforma de acompanhamento dos programas da Diretoria de Políticas Habitacionais.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2314365d'/%3E%3Cpath d='M6 16 16 7l10 9v9h-7v-6h-6v6H6z' fill='%23fff'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <a class="pular" href="#conteudo">Ir para o conteúdo</a>
+  <header class="topo">
+    <div class="topo-in">
+      <div class="marca">
+        <img src="assets/marca-dph.svg" alt="" class="brasao">
+        <div><div class="marca-t">Inteligência Habitacional</div><div class="marca-s">Diretoria de Políticas Habitacionais · DPH</div></div>
+      </div>
+      <nav id="nav-principal" aria-label="Seções principais"></nav>
+      <button id="btn-filtros" class="btn filtros-toggle" type="button" aria-controls="trilho">Filtros</button>
+    </div>
+  </header>
+  <div class="casca">
+    <aside id="trilho" class="trilho" aria-label="Filtros"></aside>
+    <main id="conteudo" class="principal" tabindex="-1">
+      <div class="estado carregando">Carregando…</div>
+    </main>
+  </div>
+  <footer class="rodape">DPH · Plataforma de inteligência habitacional. Os indicadores são calculados diretamente das planilhas de acompanhamento carregadas; não há dados simulados.</footer>
+  <script src="vendor/d3.min.js"></script>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

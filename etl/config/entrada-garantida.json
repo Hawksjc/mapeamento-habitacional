@@ -1,0 +1,27 @@
+{
+  "id": "entrada-garantida",
+  "nome": "Entrada Garantida",
+  "descricao": "Beneficiários aprovados com subsídio, por empreendimento e município.",
+  "ordem": 1,
+  "arquivo_planilha": "*.xlsx",
+  "aba": 0,
+  "parametros": {
+    "subsidio_unitario": 20000,
+    "subsidio_origem": "Referência do BI atual: R$ 612.200.000 ÷ 30.610 aprovados = R$ 20.000 por aprovado. Confirmar com a DPH.",
+    "dias_sem_atualizacao": 365,
+    "renda_familiar_minima_plausivel": 500,
+    "renda_comprovada_maxima_plausivel": 10000,
+    "idade_minima_plausivel": 16,
+    "idade_maxima_plausivel": 100,
+    "aluguel_maximo_plausivel": 5000,
+    "quartos_maximo_plausivel": 10,
+    "comodos_maximo_plausivel": 20,
+    "tempo_maximo_plausivel": 100
+  },
+  "aliases_geo": {
+    "SAO CAETANO": "São Caitano",
+    "LAGOA DE ITAENGA": "Lagoa do Itaenga",
+    "BELEM DO SAO FRANCISCO": "Belém de São Francisco"
+  },
+  "fonte_csv_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vR_X8UH9pK6vMNutUmzwJLuUOdrpGnGudZrQAUkY2wnXOpU45ESAt8IxwCSJMoIdyo1TSFcDQMSDbIH/pub?output=csv"
+}

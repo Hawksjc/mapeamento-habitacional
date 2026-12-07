@@ -1,0 +1,3 @@
+Coloque aqui a planilha de acompanhamento do Entrada Garantida (.xlsx) e rode:  python etl/build.py
+A planilha contém dados pessoais: mantenha-a apenas em ambiente controlado e não a versione.
+Opcional: oferta_unidades.csv (id_empreendimento,unidades_disponibilizadas).

@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.DS_Store
+~$*
+# Planilhas de origem contêm dados pessoais — não versionar
+dados/**/*.xlsx
+dados/**/*.csv
+
+# Segredos e configurações locais
+.env
+.env.*
+!.env.example
